@@ -1,0 +1,154 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+header {
+    background: white;
+    border-bottom: 1px solid #eaeaea;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #1e3a8a; /* biru */
+}
+
+header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* NAVBAR */
+nav {
+    background: white;
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eaeaea;
+}
+
+nav a {
+    color: #555;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #e0ecff;
+    color: #1e3a8a;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+h1 {
+    color: #1e3a8a;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 20px;
+    color: #1e3a8a;
+}
+
+button {
+    background: #2563eb; /* biru utama */
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e40af; /* biru lebih gelap */
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #2563eb;
+}
+
+img {
+    width: 100%;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.question {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.question-text {
+    font-weight: 600;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.option:hover {
+    border-color: #2563eb;
+    background-color: #f0f7ff;
+}
+
+.option input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #2563eb; /* biru */
+    cursor: pointer;
+}
+
+.option span {
+    font-size: 14px;
+}
+
+.gambarjarkom {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.gambaremail {
+    width: 500px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>Quiz</h1>
+    <p>Muhammad Rizky Handi | 2522105018</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="ip.html">IP Address</a>
+    <a href="email.html">E-Mail</a>
+    <a href="simulation.html">Simulation</a>
+    <a href="quiz.html">Quiz</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Quiz</h2>
+
+<div class="question">
+    
+    <!-- SOAL NOMOR 1 -->
+    <p class="question-text">Apa yang dimaksud dengan IP Address?</p>
+    <label class="option">
+        <span>Alamat fisik komputer</span>
+        <input type="radio" name="q1" value="a">
+    </label>
+
+    <label class="option">
+        <span>Identitas unik perangkat dalam jaringan komputer</span>
+        <input type="radio" name="q1" value="b">
+    </label>
+
+    <label class="option">
+        <span>Nama pengguna internet</span>
+        <input type="radio" name="q1" value="c">
+    </label>
+
+    <label class="option">
+        <span>Program untuk mengirim email</span>
+        <input type="radio" name="q1" value="d">
+    </label>
+
+    <!-- SOAL NOMOR 2 -->
+    <p class="question-text">Fungsi utama IP Address adalah</p>
+    <label class="option">
+        <span>Mengubah file menjadi dokumen</span>
+        <input type="radio" name="q2" value="a">
+    </label>
+
+    <label class="option">
+        <span>Menghubungkan komputer dengan printer</span>
+        <input type="radio" name="q2" value="b">
+    </label>
+
+    <label class="option">
+        <span>Mengidentifikasi dan memungkinkan komunikasi antar perangkat dalam jaringan</span>
+        <input type="radio" name="q2" value="c">
+    </label>
+
+    <label class="option">
+        <span>Menyimpan data pengguna</span>
+        <input type="radio" name="q2" value="d">
+    </label>
+
+    <!-- SOAL NOMOR 3 -->
+    <p class="question-text">Berikut yang merupakan contoh alamat IPv4 adalah</p>
+    <label class="option">
+        <span>192.168.1.1</span>
+        <input type="radio" name="q3" value="a">
+    </label>
+
+    <label class="option">
+        <span>2001:db8::1</span>
+        <input type="radio" name="q3" value="b">
+    </label>
+
+    <label class="option">
+        <span>www.google.com</span>
+        <input type="radio" name="q3" value="c">
+    </label>
+
+    <label class="option">
+        <span>user@gmail.com</span>
+        <input type="radio" name="q3" value="d">
+    </label>
+
+    <!-- SOAL NOMOR 4 -->
+    <p class="question-text">IPv6 dikembangkan karena</p>
+    <label class="option">
+        <span>IPv4 terlalu sulit digunakan</span>
+        <input type="radio" name="q4" value="a">
+    </label>
+
+    <label class="option">
+        <span>Jumlah alamat IPv4 semakin terbatas</span>
+        <input type="radio" name="q4" value="b">
+    </label>
+
+    <label class="option">
+        <span>IPv4 tidak dapat terhubung ke internet</span>
+        <input type="radio" name="q4" value="c">
+    </label>
+
+    <label class="option">
+        <span>IPv6 lebih lambat dibanding IPv4</span>
+        <input type="radio" name="q4" value="d">
+    </label>
+
+    <!-- SOAL NOMOR 5 -->
+    <p class="question-text">IP Address yang dapat digunakan secara langsung di internet disebut</p>
+    <label class="option">
+        <span>Private IP Address</span>
+        <input type="radio" name="q5" value="a">
+    </label>
+
+    <label class="option">
+        <span>Static IP Address</span>
+        <input type="radio" name="q5" value="b">
+    </label>
+
+    <label class="option">
+        <span>Public IP Address</span>
+        <input type="radio" name="q5" value="c">
+    </label>
+
+    <label class="option">
+        <span>Dynamic IP Address</span>
+        <input type="radio" name="q5" value="d">
+    </label>
+</div>
+
+    <button onclick="submitQuiz()">Submit</button>
+
+    <h3 id="result"></h3>
+</div>
+
+</body>
+</html>
